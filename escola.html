@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Power Garage — Plano de Negócios (Resumo)</title>
+  <style>
+    /* Reset simples */
+    *{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --accent:#1f2937; /* antracite */
+      --brand:#ef4444; /* vermelho de destaque */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f3f4f6;
+      --glass: rgba(255,255,255,0.7);
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{background:linear-gradient(180deg,#0f172a 0%, #071133 100%), var(--bg); color:#0b1220; min-height:100vh; padding:24px;}
+    .container{max-width:980px;margin:0 auto;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:12px;padding:22px;backdrop-filter: blur(6px);box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    header{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+    .logo{width:84px;height:84px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#f97316);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px}
+    h1{font-size:22px;color:white}
+    p.lead{color:var(--muted);margin-top:6px}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr} .aside{order:2}}
+
+    .card{background:var(--card);border-radius:12px;padding:16px;box-shadow:0 3px 10px rgba(2,6,23,0.15)}
+    h2{font-size:16px;margin-bottom:8px}
+    ul{margin-top:8px;list-style:disc;padding-left:18px;color:#111827}
+    .muted{color:var(--muted);font-size:13px}
+
+    /* Services list */
+    .service{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px dashed #eee}
+    .service:last-child{border-bottom:0}
+    .tag{min-width:86px;font-weight:700;color:var(--brand)}
+
+    /* Pricing & calculator */
+    .price{font-weight:800;font-size:18px}
+    .calc{display:flex;gap:8px;align-items:center;margin-top:10px}
+    .input{padding:8px;border-radius:8px;border:1px solid #e6e9ee;width:110px}
+    .btn{background:var(--accent);color:white;padding:8px 10px;border-radius:8px;border:0;cursor:pointer}
+
+    /* Aside */
+    .aside .card{margin-bottom:12px}
+
+    footer{margin-top:14px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* small badges */
+    .badge{display:inline-block;background:#f3f4f6;padding:6px 8px;border-radius:999px;font-weight:700;font-size:12px}
+    .flex{display:flex;gap:10px;align-items:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">PG</div>
+      <div>
+        <h1>Power Garage — Resumo do Plano</h1>
+        <p class="lead">Manutenção e personalização automotiva para carros e motos — qualidade, rapidez e confiança.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2>1 — Identificação do negócio</h2>
+          <p class="muted">Nome:</p>
+          <p><strong>Power Garage</strong></p>
+          <p class="muted">Área de atuação:</p>
+          <p>Máquinas automotivas e serviços para carros e motos.</p>
+          <p class="muted">Propósito (Missão):</p>
+          <p>Oferecer manutenção e personalização automotiva com qualidade, rapidez e confiança, garantindo a satisfação e segurança do cliente.</p>
+        </section>
+
+        <section class="card" style="margin-top:12px">
+          <h2>2 — Produtos e serviços</h2>
+          <div class="service"><div class="tag">Serviços</div><div>Troca de óleo; Alinhamento; Balanceamento; Revisão completa; Pintura; Funilaria; Personalização de carros e motos.</div></div>
+          <p class="muted" style="margin-top:8px">Por que as pessoas comprariam?</p>
+          <p>Todos os proprietários precisam de manutenção confiável e muitos buscam personalizar seus veículos com estilo e segurança.</p>
+        </section>
+
+        <section class="card" style="margin-top:12px">
+          <h2>3 — Público-alvo</h2>
+          <p><strong>Perfil:</strong> Homens de 18 a 55 anos, apaixonados por carros e motos, que valorizam qualidade e atendimento diferenciado.</p>
+          <p class="muted" style="margin-top:6px">Quem procura/necessita?</p>
+          <ul>
+            <li>Proprietários de veículos</li>
+            <li>Moto clubes</li>
+            <li>Motoristas de aplicativo</li>
+            <li>Amantes de carros tunados</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:12px">
+          <h2>4 — Concorrência e diferencial</h2>
+          <p class="muted">Concorrentes:</p>
+          <p>Oficinas mecânicas tradicionais e centros automotivos.</p>
+          <p class="muted" style="margin-top:6px">Diferenciais do Power Garage:</p>
+          <ul>
+            <li>Atendimento personalizado</li>
+            <li>Espaço moderno e confortável</li>
+            <li>Wi‑Fi na área de espera</li>
+            <li>Pacotes de manutenção mensal</li>
+            <li>Foco em personalização visual</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:12px">
+          <h2>5 — Estrutura e financiamentos</h2>
+          <p class="muted">Local de funcionamento:</p>
+          <p>Galpão ou ponto comercial amplo, com fácil acesso e estacionamento.</p>
+          <p class="muted" style="margin-top:6px">Necessário para começar:</p>
+          <ul>
+            <li>Ferramentas profissionais</li>
+            <li>Elevadores automáticos</li>
+            <li>Compressores de ar</li>
+            <li>Estoque de peças</li>
+            <li>Equipamentos de pintura e funilaria</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:12px">
+          <h2>6 — Custos e lucro</h2>
+          <p class="muted">Principais gastos iniciais:</p>
+          <ul>
+            <li>Aluguel do espaço</li>
+            <li>Equipamentos e ferramentas</li>
+            <li>Estoque</li>
+            <li>Marketing</li>
+            <li>Mão de obra</li>
+          </ul>
+          <p class="muted" style="margin-top:6px">Tabela de preços (exemplo):</p>
+          <ul>
+            <li>Troca de óleo — <strong>R$ 120</strong></li>
+            <li>Revisão completa — <strong>R$ 400</strong></li>
+            <li>Pintura / martelinho — <strong>R$ 300 a R$ 800</strong></li>
+          </ul>
+          <p class="muted" style="margin-top:6px">Margem de lucro estimada:</p>
+          <p>Lucro líquido estimado entre <strong>35%</strong> e <strong>50%</strong> dependendo do serviço.</p>
+
+          <div style="margin-top:10px">
+            <label for="priceInput" class="muted">Simule lucro (insira preço de venda):</label>
+            <div class="calc">
+              <input id="priceInput" class="input" type="number" min="0" value="400" />
+              <select id="costSelect" class="input">
+                <option value="260">Custo estimado R$ 260</option>
+                <option value="120">Custo estimado R$ 120</option>
+                <option value="180">Custo estimado R$ 180</option>
+              </select>
+              <button id="calcBtn" class="btn">Calcular</button>
+            </div>
+            <p id="result" class="muted" style="margin-top:8px">Lucro: —</p>
+          </div>
+        </section>
+
+      </main>
+
+      <aside class="aside">
+        <div class="card">
+          <h2>Resumo rápido</h2>
+          <p><span class="badge">Power Garage</span> • Serviços automotivos e personalização</p>
+          <p class="muted" style="margin-top:8px">Público‑alvo: Homens 18–55 | Moto clubes | Motoristas</p>
+        </div>
+
+        <div class="card">
+          <h2>Pacotes sugeridos</h2>
+          <ul>
+            <li>Pacote Mensal — inspeção + troca de óleo</li>
+            <li>Pacote Segurança — revisão completa + balanceamento</li>
+            <li>Pacote Visual — pintura parcial + personalização</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Contato (exemplo)</h2>
+          <p class="muted">Telefone: (00) 9 0000-0000</p>
+          <p class="muted">Endereço: Rua Exemplo, 123 — Galpão A</p>
+          <div style="margin-top:8px" class="flex">
+            <button class="btn" onclick="printResumo()">Imprimir resumo</button>
+            <button class="btn" onclick="copyResumo()">Copiar resumo</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="muted">Feito para: Power Garage — Plano de negócio resumido</div>
+    </footer>
+  </div>
+
+  <script>
+    // Calculadora simples de margem
+    function calcLucro(precoVenda, custo){
+      const lucro = precoVenda - custo;
+      const margem = (lucro / precoVenda) * 100;
+      return {lucro: lucro.toFixed(2), margem: margem.toFixed(1)};
+    }
+
+    document.getElementById('calcBtn').addEventListener('click', ()=>{
+      const preco = Number(document.getElementById('priceInput').value) || 0;
+      const custo = Number(document.getElementById('costSelect').value) || 0;
+      const res = calcLucro(preco, custo);
+      const resultEl = document.getElementById('result');
+      if(preco <= 0){ resultEl.textContent = 'Insira um preço de venda válido.'; return }
+      resultEl.innerHTML = `Lucro estimado: <strong>R$ ${res.lucro}</strong> — Margem: <strong>${res.margem}%</strong>`;
+    });
+
+    function printResumo(){ window.print(); }
+
+    function copyResumo(){
+      const texto = `Power Garage — Resumo\n\nMissão: Oferecer manutenção e personalização automotiva com qualidade, rapidez e confiança.\nServiços: Troca de óleo, alinhamento, balanceamento, revisão, pintura, funilaria e personalização.\nPreços exemplo: Troca de óleo R$120 | Revisão R$400`;
+      navigator.clipboard.writeText(texto).then(()=>{
+        alert('Resumo copiado para a área de transferência.');
+      }).catch(()=>{ alert('Falha ao copiar — verifique permissão do navegador.'); })
+    }
+  </script>
+</body>
+</html>
